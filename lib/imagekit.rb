@@ -1,2 +1,2 @@
-require "imagekit/version"
-require "imagekit/imagekit"
+require_relative "imagekit/version"
+require_relative "imagekit/imagekit"
